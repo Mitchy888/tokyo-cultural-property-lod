@@ -1,0 +1,2262 @@
+@prefix ex: <https://example.org/tokyo-cultural-property/> .
+@prefix geo1: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:1 a schema:Place ;
+    rdfs:label "Yushima-tenmangu Omote Torii (Front Shrine Gate of Yushima-tenmangu Shrine)"@en,
+        "湯島天満宮表鳥居"@ja ;
+    geo1:lat 35.707771 ;
+    geo1:long 139.768204 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都文京区湯島3-30-1"@ja .
+
+ex:10 a schema:Place ;
+    rdfs:label "Kyu McCaleb-tei; Zoshigaya Kyu Senkyoshikan (McCaleb Old Missionary House)"@en,
+        "旧マッケーレブ邸（雑司が谷旧宣教師館）"@ja ;
+    geo1:lat 35.720743 ;
+    geo1:long 139.720577 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都豊島区雑司が谷1-25-5"@ja .
+
+ex:100 a schema:Place ;
+    rdfs:label "Mokuzo Nanban-fu Rakan Zazo (Wooden Statue of Seated Arhat in Western Style Cloak)"@en,
+        "木造南蛮風羅漢坐像"@ja ;
+    geo1:lat 33.109527 ;
+    geo1:long 139.78894 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都八丈町大賀郷1168"@ja .
+
+ex:101 a schema:Place ;
+    rdfs:label "Doban MINAMOTO-no-Tametomo Shinzo (Copper Statue of MINAMOTO-no-Tametomo)"@en,
+        "銅板源為朝神像"@ja ;
+    geo1:lat 33.109527 ;
+    geo1:long 139.78894 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都八丈町大賀郷1168"@ja .
+
+ex:102 a schema:Place ;
+    rdfs:label "Shihon Chakushoku SASAKI Jirodayu Korenobu Shozo narabini Den, KONDO Tomizo Hitsu (Portrait of SASAKI Jirodayu Korenobu,  with His Biography; Color on Paper)"@en,
+        "紙本着色佐々木次郎太夫伊信肖像并伝（近藤富蔵筆）"@ja ;
+    geo1:lat 32.464535 ;
+    geo1:long 139.767136 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都青ケ島村休戸郷"@ja .
+
+ex:103 a schema:Place ;
+    rdfs:label "Murayama Oshima Tsumugi; Itajime Kinugasuri-ori (Murayama Oshima Pongee Fabric, Fabric woven Using Silk threads Resist-dyed by Pinching Plates)"@en,
+        "村山大島紬　（板締絹絣織）"@ja ;
+    geo1:lat 35.755958 ;
+    geo1:long 139.384916 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/工芸技術> ;
+    schema:address "東京都武蔵村山市本町2-2-1"@ja .
+
+ex:104 a schema:Place ;
+    rdfs:label "Gundo Gami (Gundo Paper)"@en,
+        "軍道紙"@ja ;
+    geo1:lat 35.723031 ;
+    geo1:long 139.178845 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/工芸技術> ;
+    schema:address "あきる野市乙津671"@ja .
+
+ex:105 a schema:Place ;
+    rdfs:label "Sendagaya no Fujizuka (Fujizuka Mound at Sendagaya)"@en,
+        "千駄ケ谷の冨士塚"@ja ;
+    geo1:lat 35.677697 ;
+    geo1:long 139.709369 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/有形民俗文化財> ;
+    schema:address "東京都渋谷区千駄ケ谷1-1-24"@ja .
+
+ex:106 a schema:Place ;
+    rdfs:label "Musashino, Nogawa Ryuiki, no Suisha Keiei Noka (Watermilling Houseｈold in Musashino Area)"@en,
+        "武蔵野（野川流域）の水車経営農家"@ja ;
+    geo1:lat 35.67741 ;
+    geo1:long 139.53029 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/有形民俗文化財> ;
+    schema:address "東京都三鷹市大沢6-10-15（面積1024.08㎡）"@ja .
+
+ex:107 a schema:Place ;
+    rdfs:label "Kyu INABA-ke Jutaku (Former House of INABA Family)"@en,
+        "旧稲葉家住宅"@ja ;
+    geo1:lat 35.790273 ;
+    geo1:long 139.250816 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/有形民俗文化財> ;
+    schema:address "東京都青梅市森下町499"@ja .
+
+ex:108 a schema:Place ;
+    rdfs:label "Nakazato no Fujizuka (Fujizuka Mound at Nakazato)"@en,
+        "中里の富士塚"@ja ;
+    geo1:lat 35.783811 ;
+    geo1:long 139.518492 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/有形民俗文化財> ;
+    schema:address "東京都清瀬市中里3-991"@ja .
+
+ex:109 a schema:Place ;
+    rdfs:label "Kotanba Kumano-jinja no Butai (Stage of Kotaba Kumano-jinja Shrine)"@en,
+        "小丹波熊野神社の舞台"@ja ;
+    geo1:lat 35.817899 ;
+    geo1:long 139.151716 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/有形民俗文化財> ;
+    schema:address "東京都西多摩郡奥多摩町小丹波473"@ja .
+
+ex:11 a schema:Place ;
+    rdfs:label "Yakuo-in Izunagongen-do (Izunagongen-do Hall of Yakuo-in Temple)"@en,
+        "薬王院飯繩権現堂"@ja ;
+    geo1:lat 35.62743 ;
+    geo1:long 139.250311 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都八王子市高尾町2177"@ja .
+
+ex:110 a schema:Place ;
+    rdfs:label "Kiyose-shi Shitajuku no \"Fusegi\" Gyoji (\"Fusegi\" Event of Kiyose City)"@en,
+        "清瀬市下宿の「ふせぎ」行事"@ja ;
+    geo1:lat 35.799679 ;
+    geo1:long 139.537485 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/無形民俗文化財（風俗慣習）> ;
+    schema:address "東京都清瀬市下宿地区"@ja .
+
+ex:111 a schema:Place ;
+    rdfs:label "Kashitate no Te-odori (Folk Dance with Hand Movement of Kashitate)"@en,
+        "樫立の手踊"@ja ;
+    geo1:lat 33.079681 ;
+    geo1:long 139.79464 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/無形民俗文化財（民俗芸能）> ;
+    schema:address "東京都八丈町樫立地区"@ja .
+
+ex:112 a schema:Place ;
+    rdfs:label "Okue-shi KANO-ke Bosho (Graveyard of Shogunate Painter KANO Family)"@en,
+        "奥絵師狩野家墓所"@ja ;
+    geo1:lat 35.579586 ;
+    geo1:long 139.708578 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都大田区池上1-1、2-10（池上本門寺墓所）"@ja .
+
+ex:113 a schema:Place ;
+    rdfs:label "Horaisan Kofun (Horaisan Tomb Mound)"@en,
+        "宝?山古墳"@ja ;
+    geo1:lat 35.592843 ;
+    geo1:long 139.663409 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都大田区田園調布4-4"@ja .
+
+ex:114 a schema:Place ;
+    rdfs:label "Tamagawadai Kofun-gun (Tamagawadai Tomb Mounds Group)"@en,
+        "多摩川台古墳群"@ja ;
+    geo1:lat 35.590063 ;
+    geo1:long 139.666173 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都大田区田園調布1-63ほか"@ja .
+
+ex:115 a schema:Place ;
+    rdfs:label "Noge Otsuka Kofun (Noge Otsuka Tomb Mound)"@en,
+        "野毛大塚古墳"@ja ;
+    geo1:lat 35.605274 ;
+    geo1:long 139.642335 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都世田谷区野毛1-25"@ja .
+
+ex:116 a schema:Place ;
+    rdfs:label "Setagaya Daikan Yashiki (Setagaya Magistrate's Residence)"@en,
+        "世田谷代官屋敷"@ja ;
+    geo1:lat 35.641392 ;
+    geo1:long 139.647661 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都世田谷区世田谷1-29-18"@ja .
+
+ex:117 a schema:Place ;
+    rdfs:label "Todoroki Keikoku 3-go Oketsu (Todoroki Valley Tunnel Tomb  No. 3)"@en,
+        "等々力渓谷三号横穴"@ja ;
+    geo1:lat 35.604349 ;
+    geo1:long 139.646185 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都世田谷区等々力1-22"@ja .
+
+ex:118 a schema:Place ;
+    rdfs:label "TOKUTOMI Roka Kyutaku (Former House of TOKUTOMI Roka)"@en,
+        "徳冨蘆花旧宅"@ja ;
+    geo1:lat 35.661958 ;
+    geo1:long 139.611108 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都世田谷区粕谷1-20-1"@ja .
+
+ex:119 a schema:Place ;
+    rdfs:label "Nishigahara Kaizuka (Nishigahara Shell Mounds)"@en,
+        "西ケ原貝塚"@ja ;
+    geo1:lat 35.744499 ;
+    geo1:long 139.742019 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都北区西ヶ原3-3-1"@ja .
+
+ex:12 a schema:Place ;
+    rdfs:label "Takaosan Fudo-do (Fudo-do Hall of Mt. Takao)"@en,
+        "髙尾山不動堂"@ja ;
+    geo1:lat 35.62743 ;
+    geo1:long 139.250311 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都八王子市高尾町2177"@ja .
+
+ex:120 a schema:Place ;
+    rdfs:label "TAKI-ke Bosho (Graveyard of TAKI Family)"@en,
+        "多紀家墓所"@ja ;
+    geo1:lat 35.743985 ;
+    geo1:long 139.749624 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都北区上中里1-159"@ja .
+
+ex:121 a schema:Place ;
+    rdfs:label "Moro Iseki (Moro Remains)"@en,
+        "茂呂遺跡"@ja ;
+    geo1:lat 35.753777 ;
+    geo1:long 139.675993 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都板橋区小茂根5-17"@ja .
+
+ex:122 a schema:Place ;
+    rdfs:label "Osaki Iseki (Osaki Remains)"@en,
+        "尾崎遺跡"@ja ;
+    geo1:lat 35.746688 ;
+    geo1:long 139.639891 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都練馬区春日町5-12-1"@ja .
+
+ex:123 a schema:Place ;
+    rdfs:label "Kasaijo Ato (Remains of Kasai Castle)"@en,
+        "葛西城跡"@ja ;
+    geo1:lat 35.755176 ;
+    geo1:long 139.854983 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都葛飾区青戸7-21-7"@ja .
+
+ex:124 a schema:Place ;
+    rdfs:label "Tateishi"@en,
+        "立石"@ja ;
+    geo1:lat 35.739772 ;
+    geo1:long 139.855751 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都葛飾区立石8-37-17"@ja .
+
+ex:125 a schema:Place ;
+    rdfs:label "Ichinoe Nanushi Yashiki (Ichinoe-Nanushi-Yashiki Old Residence of Village Head)"@en,
+        "一之江名主屋敷"@ja ;
+    geo1:lat 35.698204 ;
+    geo1:long 139.889458 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都江戸川区春江町2-21-20"@ja .
+
+ex:126 a schema:Place ;
+    rdfs:label "Katakura-jo Ato (Remains of Katakura Castle)"@en,
+        "片倉城跡"@ja ;
+    geo1:lat 35.639685 ;
+    geo1:long 139.337905 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都八王子市片倉町2423"@ja .
+
+ex:127 a schema:Place ;
+    rdfs:label "Koun-ji Kyoiki (Precincts of Koun-ji Temple)"@en,
+        "広園寺境域"@ja ;
+    geo1:lat 35.646741 ;
+    geo1:long 139.316795 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都八王子市山田町1577"@ja .
+
+ex:128 a schema:Place ;
+    rdfs:label "Deyama Oketsubogun Dai-8 go Bo (Tomb No. 8 of the Cluster of Tunnel Tombs at Deyama)"@en,
+        "出山横穴墓群第８号墓"@ja ;
+    geo1:lat 35.680365 ;
+    geo1:long 139.53808 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都三鷹市大沢2-1097-1"@ja .
+
+ex:129 a schema:Place ;
+    rdfs:label "Tennei-ji Kyoiki (Precincts of Tennei-ji Temple)"@en,
+        "天寧寺境域"@ja ;
+    geo1:lat 35.801091 ;
+    geo1:long 139.269716 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都青梅市根ケ布1-454"@ja .
+
+ex:13 a schema:Place ;
+    rdfs:label "Kouon-ji (Kouon-ji Temple)"@en,
+        "広園寺　"@ja ;
+    geo1:lat 35.646741 ;
+    geo1:long 139.316795 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都八王子市山田町1577"@ja .
+
+ex:130 a schema:Place ;
+    rdfs:label "Kaizen-ji Kyoiki (Precincts of Kaizen-ji Temple)"@en,
+        "海禅寺境域"@ja ;
+    geo1:lat 35.804159 ;
+    geo1:long 139.21523 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都青梅市二俣尾4-962、963"@ja .
+
+ex:131 a schema:Place ;
+    rdfs:label "Anraku-ji kyoiki (Precincts of Anraku-ji Temple)"@en,
+        "安楽寺境域"@ja ;
+    geo1:lat 35.838484 ;
+    geo1:long 139.275364 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都青梅市成木1-583ほか"@ja .
+
+ex:132 a schema:Place ;
+    rdfs:label "Torakashiwa-jinja Kyoiki (Precincts of Torakashiwa-jinja Shrine)"@en,
+        "虎柏神社境域　"@ja ;
+    geo1:lat 35.79725 ;
+    geo1:long 139.267874 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都青梅市根ケ布1-316"@ja .
+
+ex:133 a schema:Place ;
+    rdfs:label "Omeshinmachi no Oido (Large Well of Omeshinmachi)"@en,
+        "青梅新町の大井戸"@ja ;
+    geo1:lat 35.78928 ;
+    geo1:long 139.299419 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都青梅市新町2-27"@ja .
+
+ex:134 a schema:Place ;
+    rdfs:label "Dainichi-do Kyoiki oyobi Hiyoshi-jinja Kyoiki (Precincts of Dainichi-do Temple and Hiyoshi-jinja Shrine)"@en,
+        "大日堂境域及び日吉神社境域"@ja ;
+    geo1:lat 35.706113 ;
+    geo1:long 139.346224 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都昭島市拝島町1-10-14及び19"@ja .
+
+ex:135 a schema:Place ;
+    rdfs:label "Honmachida Iseki (Honmachida Remains)"@en,
+        "本町田遺跡"@ja ;
+    geo1:lat 35.567928 ;
+    geo1:long 139.449028 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都町田市本町田3455-36ほか"@ja .
+
+ex:136 a schema:Place ;
+    rdfs:label "Hinoshuku Waki Honjin Ato (Remains of Officially sub-appointed Inn at Hinoshuku (Hino Post Town))"@en,
+        "日野宿脇本陣跡"@ja ;
+    geo1:lat 35.678081 ;
+    geo1:long 139.399628 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都日野市日野本町2-15-9"@ja .
+
+ex:137 a schema:Place ;
+    rdfs:label "Shin'yama Iseki (Shin'yama Remains)"@en,
+        "新山遺跡"@ja ;
+    geo1:lat 35.75187 ;
+    geo1:long 139.500131 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都東久留米市下里3-21-1ほか"@ja .
+
+ex:138 a schema:Place ;
+    rdfs:label "Shimozato Honmura Iseki (Shimozato Honmura Remains)"@en,
+        "下里本邑遺跡"@ja ;
+    geo1:lat 35.761572 ;
+    geo1:long 139.509279 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都東久留米市野火止3-3-4"@ja .
+
+ex:139 a schema:Place ;
+    rdfs:label "Kuki Hanshu Nagatoro Hanshu YONEKITSU-ke Bosho (Graveyard of YONEKITSU Family, Lords of Kuki and Nagatoro domains)"@en,
+        "久喜藩主・長瀞藩主　米津家墓所"@ja ;
+    geo1:lat 35.757192 ;
+    geo1:long 139.517357 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都東久留米市幸町4-2-40"@ja .
+
+ex:14 a schema:Place ;
+    rdfs:label "Yakuo-in Nio-mon (Nio-mon Gate of Yakuo-in Temple)"@en,
+        "薬王院二王門"@ja ;
+    geo1:lat 35.62743 ;
+    geo1:long 139.250311 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都八王子市高尾町2177"@ja .
+
+ex:140 a schema:Place ;
+    rdfs:label "Inarizuka Kofun (Inarizuka Tomb Mound)"@en,
+        "稲荷塚古墳"@ja ;
+    geo1:lat 35.638592 ;
+    geo1:long 139.43473 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都多摩市百草1140-1ほか"@ja .
+
+ex:141 a schema:Place ;
+    rdfs:label "Kasuminoseki Minami Kidosaku Ato (Remains of Fence with Wooden Gate at Kasuminoseki Minami)"@en,
+        "霞ノ関南木戸柵跡"@ja ;
+    geo1:lat 35.641089 ;
+    geo1:long 139.449278 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都多摩市関戸5-35-5"@ja .
+
+ex:142 a schema:Place ;
+    rdfs:label "Tama Newtown No.57 Iseki (Tama New-Town Remains No. 57)"@en,
+        "多摩ニュータウンNo.57遺跡"@ja ;
+    geo1:lat 35.62603 ;
+    geo1:long 139.42765 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都多摩市落合1-14-2"@ja .
+
+ex:143 a schema:Place ;
+    rdfs:label "Sedooka Kofun-gun (Group of Tomb Mounds at Sedo-oka)"@en,
+        "瀬戸岡古墳群"@ja ;
+    geo1:lat 35.739842 ;
+    geo1:long 139.287671 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都あきる野市瀬戸岡398-1"@ja .
+
+ex:144 a schema:Place ;
+    rdfs:label "Tokura-jo Ato (Remains of Tokura Castle)"@en,
+        "戸倉城跡"@ja ;
+    geo1:lat 35.725616 ;
+    geo1:long 139.20214 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都あきる野市戸倉328ほか"@ja .
+
+ex:145 a schema:Place ;
+    rdfs:label "Kotoku-ji Kyoiki (Precincts of Kotoku-ji Temple)"@en,
+        "広徳寺境域"@ja ;
+    geo1:lat 35.721875 ;
+    geo1:long 139.21736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都あきる野市小和田234ほか"@ja .
+
+ex:147 a schema:Place ;
+    rdfs:label "Maeda Kochi Iseki (Remains of  Maeda Cultivated Lands)"@en,
+        "前田耕地遺跡"@ja ;
+    geo1:lat 35.723982 ;
+    geo1:long 139.316109 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都あきる野市野辺1-1ほか"@ja .
+
+ex:148 a schema:Place ;
+    rdfs:label "Toshima Azusa Wake-no-Mikoto Hongu Kyoiki (Shrine Precincts of Toshima Azusa Wake-no-Mikoto Hongu Shrine)"@en,
+        "利島阿豆佐和気命本宮境域"@ja ;
+    geo1:lat 34.529696 ;
+    geo1:long 139.276952 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都利島村南御神山"@ja .
+
+ex:149 a schema:Place ;
+    rdfs:label "Toshima Oyama Koyama jinja Kyoiki (Shrine Precincts of Toshima Oyama Koyama-jinja Shrine)"@en,
+        "利島大山小山神社境域"@ja ;
+    geo1:lat 34.515663 ;
+    geo1:long 139.277276 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都利島村なが山"@ja .
+
+ex:15 a schema:Place ;
+    rdfs:label "Yakuo-in Daishi-do (Daishi-do Hall of Yakuo-in Temple)"@en,
+        "薬王院大師堂"@ja ;
+    geo1:lat 35.62743 ;
+    geo1:long 139.250311 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都八王子市高尾町2177"@ja .
+
+ex:150 a schema:Place ;
+    rdfs:label "Toshima Ori-Nobori jinja Kyoiki (Shrine Precincts of Toshima Ori-Nobori-jinja Shrine)"@en,
+        "利島下上神社境域"@ja ;
+    geo1:lat 34.521171 ;
+    geo1:long 139.284177 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都利島村東山"@ja .
+
+ex:151 a schema:Place ;
+    rdfs:label "UMETSUJI Norikiyo Haka (Grave of UMETSUJI Norikiyo)"@en,
+        "梅辻規清墓"@ja ;
+    geo1:lat 33.068052 ;
+    geo1:long 139.812183 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都八丈町中之郷上浦墓地"@ja .
+
+ex:152 a schema:Place ;
+    rdfs:label "Yaene no Metto Ido (Metto Well of Yaene)"@en,
+        "八重根のメットウ井戸"@ja ;
+    geo1:lat 33.104201 ;
+    geo1:long 139.789323 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都八丈町大賀郷"@ja .
+
+ex:153 a schema:Place ;
+    rdfs:label "SASAKI Jirodayu Korenobu Haka (Grave of SASAKI Jirodayu Korenobu)"@en,
+        "佐々木次郎太夫伊信墓"@ja ;
+    geo1:lat 32.464535 ;
+    geo1:long 139.767136 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都青ヶ島村休戸郷"@ja .
+
+ex:154 a schema:Place ;
+    rdfs:label "Masakado-zuka (Mound of Masakado)"@en,
+        "将門塚"@ja ;
+    geo1:lat 35.687353 ;
+    geo1:long 139.762519 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都千代田区大手町1-2"@ja .
+
+ex:155 a schema:Place ;
+    rdfs:label "FUJITA Toko Gobo-chimei no tokoro (Memorial Place of FUJITA Toko)"@en,
+        "藤田東湖護母致命の処"@ja ;
+    geo1:lat 35.704826 ;
+    geo1:long 139.748192 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都文京区後楽1-6-6"@ja .
+
+ex:156 a schema:Place ;
+    rdfs:label "MORI Ogai Iseki (Site of MORI Ogai)"@en,
+        "森?外遺跡"@ja ;
+    geo1:lat 35.724849 ;
+    geo1:long 139.760629 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都文京区千駄木1-23-4"@ja .
+
+ex:157 a schema:Place ;
+    rdfs:label "TODA Mosui Haka (Grave of TODA Mosui)"@en,
+        "戸田茂睡墓"@ja ;
+    geo1:lat 35.713968 ;
+    geo1:long 139.796449 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区浅草2-3-1"@ja .
+
+ex:158 a schema:Place ;
+    rdfs:label "Rokujizo ishidoro (Stone Lantern with six Jizo Bosatsu)"@en,
+        "六地蔵石燈籠"@ja ;
+    geo1:lat 35.713968 ;
+    geo1:long 139.796449 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区浅草2-3-1"@ja .
+
+ex:159 a schema:Place ;
+    rdfs:label "TAMAGAWA Shoemon oyobi Do Seiemon Haka (Graves of TAMAGAWA Shoemon and Seiemon)"@en,
+        "玉川庄右衛門及び同清右衛門墓"@ja ;
+    geo1:lat 35.712818 ;
+    geo1:long 139.786553 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区松が谷2-3-3"@ja .
+
+ex:16 a schema:Place ;
+    rdfs:label "Mitake-jinja Kyu Honden (Former Main Hall of Mitake-jinja Shrine)"@en,
+        "御嶽神社旧本殿"@ja ;
+    geo1:lat 35.782772 ;
+    geo1:long 139.150253 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都青梅市御岳山176"@ja .
+
+ex:160 a schema:Place ;
+    rdfs:label "OKUBO Monto Haka (Grave of OKUBO Monto)"@en,
+        "大久保主水墓"@ja ;
+    geo1:lat 35.723166 ;
+    geo1:long 139.767734 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区谷中4-2-5"@ja .
+
+ex:161 a schema:Place ;
+    rdfs:label "TANI Buncho Haka  (Grave of TANI Buncho)"@en,
+        "谷文晁墓"@ja ;
+    geo1:lat 35.714121 ;
+    geo1:long 139.784692 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区東上野6-18-12"@ja .
+
+ex:162 a schema:Place ;
+    rdfs:label """Banzui-in Chobei Haka
+ (Grave of Banzui-in Chobei)"""@en,
+        "幡随院長兵衛墓"@ja ;
+    geo1:lat 35.714121 ;
+    geo1:long 139.784692 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区東上野6-18-12"@ja .
+
+ex:163 a schema:Place ;
+    rdfs:label "Jikai Sojo Haka (Grave of Jikai Sojo)"@en,
+        "慈海僧正墓"@ja ;
+    geo1:lat 35.721453 ;
+    geo1:long 139.774204 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区上野桜木1-14-11"@ja .
+
+ex:164 a schema:Place ;
+    rdfs:label "KATSUSHIKA Hokusai Haka (Grave of KATSUSHIKA Hokusai)"@en,
+        "葛飾北斎墓"@ja ;
+    geo1:lat 35.709788 ;
+    geo1:long 139.785434 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区元浅草4-6-9"@ja .
+
+ex:165 a schema:Place ;
+    rdfs:label "YAMADA Sohen Haka (Grave of YAMADA Sohen)"@en,
+        "山田宗?墓"@ja ;
+    geo1:lat 35.71021 ;
+    geo1:long 139.790361 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区西浅草1-2-16"@ja .
+
+ex:166 a schema:Place ;
+    rdfs:label "Ryo-o-zenji Tohi (Monument of Zen priest Ryo-o)"@en,
+        "了翁禅師塔碑"@ja ;
+    geo1:lat 35.721453 ;
+    geo1:long 139.774204 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区上野桜木1-14-11"@ja .
+
+ex:167 a schema:Place ;
+    rdfs:label "Tenkai Sojo Mohatsu-to (Monument of Tenkai Sojo's hair)"@en,
+        "天海僧正毛髪塔"@ja ;
+    geo1:lat 35.712679 ;
+    geo1:long 139.774237 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区上野公園1"@ja .
+
+ex:168 a schema:Place ;
+    rdfs:label "HIGUCHI Sadakore Haka (Grave of HIGUCHI Sadakore)"@en,
+        "樋口定伊墓"@ja ;
+    geo1:lat 35.716972 ;
+    geo1:long 139.765079 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区池之端2-5-30"@ja .
+
+ex:169 a schema:Place ;
+    rdfs:label "YAMAOKA Tesshu Haka (Grave of YAMAOKA Tesshu)"@en,
+        "山岡鉄舟墓"@ja ;
+    geo1:lat 35.724189 ;
+    geo1:long 139.766754 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区谷中5-4-7"@ja .
+
+ex:17 a schema:Place ;
+    rdfs:label "Anraku-ji Hondo (Main Hall of Anraku-ji Temple)"@en,
+        "安楽寺本堂"@ja ;
+    geo1:lat 35.838484 ;
+    geo1:long 139.275364 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都青梅市成木1-583"@ja .
+
+ex:170 a schema:Place ;
+    rdfs:label "SAN'YUTEI Encho Haka (Grave of SAN'YUTEI Encho)"@en,
+        "三遊亭円朝墓"@ja ;
+    geo1:lat 35.724189 ;
+    geo1:long 139.766754 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都台東区谷中5-4-7"@ja .
+
+ex:171 a schema:Place ;
+    rdfs:label "Ako Roshi Genroku Gikyo no Ato (Remains of Heroic Act of Ako Roshi)"@en,
+        "赤穂浪士元禄義挙の跡"@ja ;
+    geo1:lat 35.693073 ;
+    geo1:long 139.794552 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都墨田区両国3-6-11、13-9～12、14-6～8"@ja .
+
+ex:172 a schema:Place ;
+    rdfs:label "KATO Chikage Haka (Grave of KATO Chikage)"@en,
+        "加藤千蔭墓"@ja ;
+    geo1:lat 35.693309 ;
+    geo1:long 139.792007 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都墨田区両国2-8-10"@ja .
+
+ex:173 a schema:Place ;
+    rdfs:label "IWASE Kyoden Haka (Grave of IWASE Kyoden)"@en,
+        "磐瀬京伝墓"@ja ;
+    geo1:lat 35.693309 ;
+    geo1:long 139.792007 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都墨田区両国2-8-10"@ja .
+
+ex:174 a schema:Place ;
+    rdfs:label "IWASE Kyozan Haka (Grave of IWASE Kyozan)"@en,
+        "磐瀬京山墓"@ja ;
+    geo1:lat 35.693309 ;
+    geo1:long 139.792007 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都墨田区両国2-8-10"@ja .
+
+ex:175 a schema:Place ;
+    rdfs:label "Nichiren Shonin Nyumetsu no Kyuseki (Historic Place of the Death of Nichiren Shonin)"@en,
+        "日蓮上人入滅の旧跡"@ja ;
+    geo1:lat 35.58002 ;
+    geo1:long 139.703895 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都大田区池上2-10-5"@ja .
+
+ex:176 a schema:Place ;
+    rdfs:label "Shogitai Senshisha Haka (Grave of Shogitai Fallen Soldier)"@en,
+        "彰義隊戦死者墓"@ja ;
+    geo1:lat 35.73403 ;
+    geo1:long 139.79286 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都荒川区南千住1-59-11"@ja .
+
+ex:177 a schema:Place ;
+    rdfs:label "Tokumarugahara"@en,
+        "徳丸ケ原"@ja ;
+    geo1:lat 35.791604 ;
+    geo1:long 139.660545 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都板橋区高島平・新河岸・三園一帯"@ja .
+
+ex:178 a schema:Place ;
+    rdfs:label "Shogetsu-in Taido (Shogetsu-in Taido Temple)"@en,
+        "松月院大堂"@ja ;
+    geo1:lat 35.779348 ;
+    geo1:long 139.646923 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都板橋区赤塚6-40-7"@ja .
+
+ex:179 a schema:Place ;
+    rdfs:label "IKENAGA Doun Haka (Grave of IKENAGA Doun)"@en,
+        "池永道雲墓"@ja ;
+    geo1:lat 35.742455 ;
+    geo1:long 139.65086 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都練馬区練馬4-27"@ja .
+
+ex:18 a schema:Place ;
+    rdfs:label "Kyu YOSHINO-ke Jutaku (Former House of YOSHINO Family)"@en,
+        "旧吉野家住宅"@ja ;
+    geo1:lat 35.788144 ;
+    geo1:long 139.297825 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都青梅市新町1-21-9"@ja .
+
+ex:180 a schema:Place ;
+    rdfs:label "Shodai ANDO Hiroshige Haka oyobi Kinenhi (Grave and Monument of the first ANDO Hiroshige) "@en,
+        "初代安藤広重墓及び記念碑"@ja ;
+    geo1:lat 35.797744 ;
+    geo1:long 139.788571 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都足立区伊興本町1-5-16"@ja .
+
+ex:181 a schema:Place ;
+    rdfs:label "ASAKA Gonsai Haka (Grave of ASAKA Gonsai)"@en,
+        "安積艮斎墓"@ja ;
+    geo1:lat 35.745868 ;
+    geo1:long 139.83147 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都葛飾区堀切3-25-16"@ja .
+
+ex:182 a schema:Place ;
+    rdfs:label "KASAI Kiyoshige Haka (Grave of KASAI Kiyoshige)"@en,
+        "葛西清重墓"@ja ;
+    geo1:lat 35.734152 ;
+    geo1:long 139.833426 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都葛飾区4つ木1-25-8"@ja .
+
+ex:183 a schema:Place ;
+    rdfs:label "YAMADA Kengyo Haka (Grave of YAMADA Kengyo)"@en,
+        "山田検校墓"@ja ;
+    geo1:lat 35.754023 ;
+    geo1:long 139.865724 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都葛飾区高砂7-13-34"@ja .
+
+ex:184 a schema:Place ;
+    rdfs:label "HARA Taneatsu Haka (Grave of HARA Taneatsu)"@en,
+        "原胤敦墓"@ja ;
+    geo1:lat 35.655468 ;
+    geo1:long 139.329732 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都八王子市上野町11-2"@ja .
+
+ex:185 a schema:Place ;
+    rdfs:label "Reiho-ji Ato (Remains of Reiho-ji Temple)"@en,
+        "鈴法寺跡"@ja ;
+    geo1:lat 35.788182 ;
+    geo1:long 139.29638 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都青梅市新町1-22-18"@ja .
+
+ex:186 a schema:Place ;
+    rdfs:label "Fuchu Kosatsuba (Bulletin Board of Fuchu)"@en,
+        "府中高札場"@ja ;
+    geo1:lat 35.669798 ;
+    geo1:long 139.476383 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都府中市宮西町5-1-1"@ja .
+
+ex:187 a schema:Place ;
+    rdfs:label "KAWASAKI Sadataka Haka (Grave of KAWASAKI Sadataka)"@en,
+        "川崎定孝墓"@ja ;
+    geo1:lat 35.65399 ;
+    geo1:long 139.518717 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都府中市押立町4-35"@ja .
+
+ex:188 a schema:Place ;
+    rdfs:label "HIRAYAMA Sueshige Haka (Grave of HIRAYAMA Sueshige)"@en,
+        "平山季重墓"@ja ;
+    geo1:lat 35.645065 ;
+    geo1:long 139.382681 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都日野市平山6-15-11"@ja .
+
+ex:189 a schema:Place ;
+    rdfs:label "Kumegawa Kosenjo (Historic Battlefield of Kumegawa)"@en,
+        "久米川古戦場"@ja ;
+    geo1:lat 35.768836 ;
+    geo1:long 139.464478 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都東村山市諏訪町2丁目付近（西宿公園）"@ja .
+
+ex:19 a schema:Place ;
+    rdfs:label "BABA-ke Oshi Jutaku (Oshi House of BABA Family)"@en,
+        "馬場家御師住宅"@ja ;
+    geo1:lat 35.785996 ;
+    geo1:long 139.151073 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都青梅市御岳山54"@ja .
+
+ex:190 a schema:Place ;
+    rdfs:label "ITO Tanboku Haka (Grave of ITO Tanboku)"@en,
+        "伊藤単朴墓"@ja ;
+    geo1:lat 35.686214 ;
+    geo1:long 139.424643 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都国立市青柳355"@ja .
+
+ex:191 a schema:Place ;
+    rdfs:label "MITA-shi Yakata Ato (Former Site of Medieval MITA Family's House)"@en,
+        "三田氏館跡"@ja ;
+    geo1:lat 35.679219 ;
+    geo1:long 139.43782 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都国立市谷保5983-1～4、5995～6005"@ja .
+
+ex:192 a schema:Place ;
+    rdfs:label "Tamagawa Hi Ato (Remains of Monument of Tamagawa)"@en,
+        "玉川碑跡"@ja ;
+    geo1:lat 35.634794 ;
+    geo1:long 139.56568 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都狛江市中和泉4-14-13"@ja .
+
+ex:193 a schema:Place ;
+    rdfs:label "Ninomiya Jinja narabini Shiroato (Ninomiya-jinja Shrine and the Remains of Castle)"@en,
+        "二宮神社並びに城跡"@ja ;
+    geo1:lat 35.726873 ;
+    geo1:long 139.3136 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都あきる野市二宮2252"@ja .
+
+ex:194 a schema:Place ;
+    rdfs:label "KONDO Morizane Haka (Grave of KONDO Morizane)"@en,
+        "近藤守真墓"@ja ;
+    geo1:lat 33.120434 ;
+    geo1:long 139.80201 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/旧跡> ;
+    schema:address "東京都八丈町三根125"@ja .
+
+ex:195 a schema:Place ;
+    rdfs:label "Tetsugaku-do Koen (Tetsugaku-do Park)"@en,
+        "哲学堂公園"@ja ;
+    geo1:lat 35.722522 ;
+    geo1:long 139.674295 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都中野区松が丘1-34"@ja .
+
+ex:196 a schema:Place ;
+    rdfs:label "Kyu Yasuda KUSUO-tei Teien (The Former YASUDA Kusuo House and Garden)"@en,
+        "旧安田楠雄邸庭園"@ja ;
+    geo1:lat 35.727082 ;
+    geo1:long 139.760168 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都文京区千駄木5-20-18"@ja .
+
+ex:197 a schema:Place ;
+    rdfs:label "Kyu YASUDA Teien (Former Garden of YASUDA Family)"@en,
+        "旧安田庭園"@ja ;
+    geo1:lat 35.698366 ;
+    geo1:long 139.793736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都墨田区横綱1-12-1"@ja .
+
+ex:198 a schema:Place ;
+    rdfs:label "Kiyosumi Teien (Kiyosumi Gardens)"@en,
+        "清澄庭園"@ja ;
+    geo1:lat 35.679538 ;
+    geo1:long 139.796757 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都江東区清澄3-3"@ja .
+
+ex:199 a schema:Place ;
+    rdfs:label "Todoroki Keikoku (Todoroki Valley )"@en,
+        "等々力渓谷"@ja ;
+    geo1:lat 35.603518 ;
+    geo1:long 139.64804 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都世田谷区等々力1"@ja .
+
+ex:2 a schema:Place ;
+    rdfs:label "Kyudo Kaikan (Kyudo Kaikan Hall)"@en,
+        "求道会館"@ja ;
+    geo1:lat 35.713709 ;
+    geo1:long 139.757821 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都文京区本郷6-20-5"@ja .
+
+ex:20 a schema:Place ;
+    rdfs:label "Torakashiwa-jinja Honden (Main Hall of Torakashiwa-jinja Shrine)"@en,
+        "虎柏神社本殿"@ja ;
+    geo1:lat 35.802624 ;
+    geo1:long 139.267127 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都青梅市根ケ布1-313"@ja .
+
+ex:200 a schema:Place ;
+    rdfs:label "Okumitake Keienchi (Okumitake Scenic Area)"@en,
+        "奥御岳景園地"@ja ;
+    geo1:lat 35.776364 ;
+    geo1:long 139.142618 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都青梅市御岳山194-1ほか"@ja .
+
+ex:201 a schema:Place ;
+    rdfs:label "Fukuoji Kyuenchi; Yakushiike Koen (Former Garden of Fukuoji; Yakushiike Park)"@en,
+        "福王寺旧園地（薬師池公園）"@ja ;
+    geo1:lat 35.577714 ;
+    geo1:long 139.447514 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都町田市野津田町3270"@ja .
+
+ex:202 a schema:Place ;
+    rdfs:label "Masugata no Ike Yusuigun (Group of Masugata Pond Springs)"@en,
+        "真姿の池湧水群"@ja ;
+    geo1:lat 35.694184 ;
+    geo1:long 139.472002 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都国分寺市西元町1-13ほか"@ja .
+
+ex:203 a schema:Place ;
+    rdfs:label "Mito Otaki (Mito Fall)"@en,
+        "三頭大滝"@ja ;
+    geo1:lat 35.739713 ;
+    geo1:long 139.029107 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都檜原村字数馬7146-1"@ja .
+
+ex:204 a schema:Place ;
+    rdfs:label "Unazawa No Yontaki (Four Falls of Unazawa)"@en,
+        "海沢の四滝"@ja ;
+    geo1:lat 35.783172 ;
+    geo1:long 139.129612 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/名勝> ;
+    schema:address "東京都奥多摩町海沢字船ケくぼ1267-1ほか"@ja .
+
+ex:205 a schema:Place ;
+    rdfs:label "Kyu Hosokawa-tei no Shii (Castanopsis at the Former Residence of HOSOKAWA Family)"@en,
+        "旧細川邸のシイ"@ja ;
+    geo1:lat 35.641949 ;
+    geo1:long 139.734104 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都港区高輪1-16-25"@ja .
+
+ex:206 a schema:Place ;
+    rdfs:label "Gyokurin-ji no Shii (Castanopsis Sieboldii at Gyokurin-ji Temple)"@en,
+        "玉林寺のシイ"@ja ;
+    geo1:lat 35.71997 ;
+    geo1:long 139.767098 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都台東区谷中1-7-15"@ja .
+
+ex:207 a schema:Place ;
+    rdfs:label "Kuhonbutsu no Kaya (Torreya Nucifera at Kuhonbutsu)"@en,
+        "九品仏のカヤ"@ja ;
+    geo1:lat 35.608276 ;
+    geo1:long 139.661386 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都世田谷区奥沢7-41-3"@ja .
+
+ex:208 a schema:Place ;
+    rdfs:label "Kuhonbutsu no Icho (Ginkgo tree at Kuhonbutsu)"@en,
+        "九品仏のイチョウ"@ja ;
+    geo1:lat 35.608276 ;
+    geo1:long 139.661386 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都世田谷区奥沢7-41-3"@ja .
+
+ex:209 a schema:Place ;
+    rdfs:label "Zen'yo-ji no Kaya (Torreya Nucifera at Zen'yo-ji Temple)"@en,
+        "善養寺のカヤ"@ja ;
+    geo1:lat 35.601702 ;
+    geo1:long 139.642336 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都世田谷区野毛2-7-11"@ja .
+
+ex:21 a schema:Place ;
+    rdfs:label "Okunitama-jinja Honden (Main Hall of Okunimata-jinja Shrine)"@en,
+        "大国魂神社本殿"@ja ;
+    geo1:lat 35.668157 ;
+    geo1:long 139.479111 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都府中市宮町3-1"@ja .
+
+ex:210 a schema:Place ;
+    rdfs:label "Sakura shogakko no Oakagashi (Big Quercus Acuta at Sakura Elementary School)"@en,
+        "桜小学校のオオアカガシ"@ja ;
+    geo1:lat 35.643036 ;
+    geo1:long 139.645231 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都世田谷区世田谷2-4-15"@ja .
+
+ex:211 a schema:Place ;
+    rdfs:label "Kishimojin Daimon Keyaki Namiki (Avenue of Japanese Zelkovas at Kishimojin Daimon)"@en,
+        "鬼子母神大門ケヤキ並木"@ja ;
+    geo1:lat 35.721176 ;
+    geo1:long 139.714283 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都豊島区雑司が谷3-16・19"@ja .
+
+ex:212 a schema:Place ;
+    rdfs:label "Zoshigaya Kishimojin no Icho (Ginkgo Tree at Kishimojin Temple, Zoshigaya)"@en,
+        "雑司が谷鬼子母神のイチョウ"@ja ;
+    geo1:lat 35.721762 ;
+    geo1:long 139.714039 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都豊島区雑司が谷3-15"@ja .
+
+ex:213 a schema:Place ;
+    rdfs:label "Oji-jinja no Icho (Ginkgo Tree at Oji-jinja Shrine)"@en,
+        "王子神社のイチョウ"@ja ;
+    geo1:lat 35.753295 ;
+    geo1:long 139.735927 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都北区王子本町1-1-12"@ja .
+
+ex:214 a schema:Place ;
+    rdfs:label "Enmei-in no Shii (Castanopsis at Enmei-in Temple)"@en,
+        "延命院のシイ"@ja ;
+    geo1:lat 35.72818 ;
+    geo1:long 139.767723 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都荒川区西日暮里3-10-1"@ja .
+
+ex:215 a schema:Place ;
+    rdfs:label "Takaosan no Sugi Namiki (Row of Cedars in Mt. Takao)"@en,
+        "髙尾山のスギ並木"@ja ;
+    geo1:lat 35.62743 ;
+    geo1:long 139.250311 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都八王子市高尾町2177"@ja .
+
+ex:216 a schema:Place ;
+    rdfs:label "Takaosan no Meshimori Sugi (Meshimori Cedar in Mt.Takao)"@en,
+        "髙尾山の飯盛スギ"@ja ;
+    geo1:lat 35.62743 ;
+    geo1:long 139.250311 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都八王子市高尾町2177"@ja .
+
+ex:217 a schema:Place ;
+    rdfs:label "Anraku-ji no Osugi (Big Cedar at Anraku-ji Temple)"@en,
+        "安楽寺の大スギ"@ja ;
+    geo1:lat 35.838484 ;
+    geo1:long 139.275364 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都青梅市成木1-583"@ja .
+
+ex:218 a schema:Place ;
+    rdfs:label "Shiofune Kannon no Osugi (Big Cedar Trees at Kannon-ji Temple in Shiofune)"@en,
+        "塩船観音の大スギ"@ja ;
+    geo1:lat 35.804241 ;
+    geo1:long 139.281239 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都青梅市塩船194"@ja .
+
+ex:219 a schema:Place ;
+    rdfs:label "Haijima no Fuji (Wisteria in Haijima)"@en,
+        "拝島のフジ"@ja ;
+    geo1:lat 35.705918 ;
+    geo1:long 139.346093 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都昭島市拝島町1-10"@ja .
+
+ex:22 a schema:Place ;
+    rdfs:label "Kyu Fuchu Machiyakuba chosha (Former Town Hall of Fuchu Town)"@en,
+        "旧府中町役場庁舎"@ja ;
+    geo1:lat 35.65653 ;
+    geo1:long 139.473017 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都府中市南町6-32"@ja .
+
+ex:220 a schema:Place ;
+    rdfs:label "Sazu no Zenjimaru-koboku (Old Tree of Zenjimaru in Sazu)"@en,
+        "佐須の禅寺丸古木"@ja ;
+    geo1:lat 35.660373 ;
+    geo1:long 139.551905 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都調布市佐須町1-7-3"@ja .
+
+ex:221 a schema:Place ;
+    rdfs:label "Baigan-ji no Keyaki (Japanese Zelkova at Baigan-ji Temple)"@en,
+        "梅岩寺のケヤキ"@ja ;
+    geo1:lat 35.771695 ;
+    geo1:long 139.474377 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都東村山市久米川町5-24-6"@ja .
+
+ex:222 a schema:Place ;
+    rdfs:label "Yabo-tenmangu Shaso (Forest of Yabo-tenman-gu Shirine)"@en,
+        "谷保天満宮社叢"@ja ;
+    geo1:lat 35.680306 ;
+    geo1:long 139.444192 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都国立市谷保5208"@ja .
+
+ex:223 a schema:Place ;
+    rdfs:label "Birikubo no Shii (Castanopsis in Birikubo)"@en,
+        "平久保のシイ"@ja ;
+    geo1:lat 35.611892 ;
+    geo1:long 139.429078 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都多摩市落合4-22"@ja .
+
+ex:224 a schema:Place ;
+    rdfs:label "Kosho-ji no Kaya (Torreya Nucifera at Kosho-ji Temple)"@en,
+        "高勝寺のカヤ"@ja ;
+    geo1:lat 35.625858 ;
+    geo1:long 139.487979 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都稲城市坂浜551"@ja .
+
+ex:225 a schema:Place ;
+    rdfs:label "Aso-jinja no Shii (Castanopsis at Aso-jinja Shrine)"@en,
+        "阿蘇神社のシイ"@ja ;
+    geo1:lat 35.762913 ;
+    geo1:long 139.297931 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都羽村市羽加美4-6-7"@ja .
+
+ex:226 a schema:Place ;
+    rdfs:label "Kotoku-ji no Tarayou (Lusten-leaf Holly; Ilex latifolia, at Kotoku-ji Temple)"@en,
+        "広徳寺のタラヨウ"@ja ;
+    geo1:lat 35.721875 ;
+    geo1:long 139.21736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都あきる野市小和田234"@ja .
+
+ex:227 a schema:Place ;
+    rdfs:label "Kotoku-ji no Kaya (Torreya Nucifera at Kotoku-ji Temple)"@en,
+        "広徳寺のカヤ"@ja ;
+    geo1:lat 35.721875 ;
+    geo1:long 139.21736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都あきる野市小和田234"@ja .
+
+ex:228 a schema:Place ;
+    rdfs:label "Minamizawa no Torinosu Sekkaigan-sanchi (Torinosu limestone area in Minamizawa)"@en,
+        "南沢の鳥ノ巣石灰岩産地"@ja ;
+    geo1:lat 35.748185 ;
+    geo1:long 139.203769 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都あきる野市大字深沢字南沢376・378から380まで、字狩佐須406・381"@ja .
+
+ex:229 a schema:Place ;
+    rdfs:label "Kogen-ji no Yamazakura (Cerasus Jamasakura at Kogon-ji Temple)"@en,
+        "光厳寺のヤマザクラ"@ja ;
+    geo1:lat 35.727333 ;
+    geo1:long 139.205064 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都あきる野市戸倉2102-イ、ハ・331-1、4、5"@ja .
+
+ex:23 a schema:Place ;
+    rdfs:label "Kyu MITSUOKA-ke Nagaya-mon (Former Nagaya-mon Gate of MITSUOKA Family)"@en,
+        "旧三岡家長屋門"@ja ;
+    geo1:lat 35.65653 ;
+    geo1:long 139.473017 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都府中市南町6-32"@ja .
+
+ex:230 a schema:Place ;
+    rdfs:label "Jizo-in no Kagonoki (Litsea Lancifolia at Jizo-in Temple)"@en,
+        "地蔵院のカゴノキ"@ja ;
+    geo1:lat 35.727323 ;
+    geo1:long 139.289955 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都あきる野市雨間1109"@ja .
+
+ex:231 a schema:Place ;
+    rdfs:label "Nippara Shonyudo (Nippara Limestone Cavern)"@en,
+        "日原鍾乳洞"@ja ;
+    geo1:lat 35.841557 ;
+    geo1:long 139.043247 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都西多摩郡奥多摩町日原"@ja .
+
+ex:232 a schema:Place ;
+    rdfs:label "Kurasawa no Hinoki (Japanese Cypress at Kurasawa)"@en,
+        "倉沢のヒノキ"@ja ;
+    geo1:lat 35.841557 ;
+    geo1:long 139.043247 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都西多摩郡奥多摩町日原567"@ja .
+
+ex:233 a schema:Place ;
+    rdfs:label "Sashikiji no Okusu (Machilus Thunbergii in Sashikiji)"@en,
+        "差木地の大クス"@ja ;
+    geo1:lat 34.688425 ;
+    geo1:long 139.403019 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都大島町差木地2"@ja .
+
+ex:234 a schema:Place ;
+    rdfs:label "Nomashi Omiya no Shii-juso (Castanopsis Forest in Nomashi Omiya)"@en,
+        "野増大宮のシイ樹叢"@ja ;
+    geo1:lat 34.733749 ;
+    geo1:long 139.356854 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都大島町野増字大宮"@ja .
+
+ex:235 a schema:Place ;
+    rdfs:label "Otaineura no Ganmyaku to Fudeshima (Dike and Ocean rock in Otaineura)"@en,
+        "おたいね浦の岩脈と筆島"@ja ;
+    geo1:lat 34.686772 ;
+    geo1:long 139.441899 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都大島町波浮港"@ja .
+
+ex:236 a schema:Place ;
+    rdfs:label "Kasuga-jinja no Inumaki Gunso (Podocarpus Macrophyllus Forest in Kasuga-jinja Shrine)"@en,
+        "春日神社のイヌマキ群叢"@ja ;
+    geo1:lat 34.687086 ;
+    geo1:long 139.415761 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都大島町差木地字ヤカタ411"@ja .
+
+ex:237 a schema:Place ;
+    rdfs:label "Doyama no Shii (Castanopsis in Doyama)"@en,
+        "堂山のシイ"@ja ;
+    geo1:lat 34.114022 ;
+    geo1:long 139.500935 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都三宅村伊豆1563"@ja .
+
+ex:238 a schema:Place ;
+    rdfs:label "Byakushin (Juniper)"@en,
+        "ビャクシン"@ja ;
+    geo1:lat 34.1208 ;
+    geo1:long 139.525119 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都三宅島三宅村神着200-1"@ja .
+
+ex:239 a schema:Place ;
+    rdfs:label "Kyu MAEKAWA-ke Jutaku Shuoku (House of MAYEKAWA Kunio)"@en,
+        "旧前川家住宅主屋"@ja ;
+    geo1:lat 35.715813 ;
+    geo1:long 139.512592 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都小金井市桜町3-7-1"@ja .
+
+ex:24 a schema:Place ;
+    rdfs:label "Kyu MITSUI-ke Haijima Bettei; Keimei Gakuen Hokusenryo (Former Villa of the MITSUI Family in Haijima; Hokusenryo Dormitory of Keimei Gakuen)"@en,
+        "旧三井家拝島別邸（啓明学園北泉寮）"@ja ;
+    geo1:lat 35.709018 ;
+    geo1:long 139.336716 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都昭島市拝島町5-11-15"@ja .
+
+ex:240 a schema:Place ;
+    rdfs:label "HARA-shi Bosho (Grave Site of HARA Family)"@en,
+        "原氏墓所"@ja ;
+    geo1:lat 35.727307 ;
+    geo1:long 139.75426 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都文京区本駒込3-19-4"@ja .
+
+ex:241 a schema:Place ;
+    rdfs:label "DAZAI Shundai Haka (Grave of DAZAI Shundai)"@en,
+        "太宰春台墓"@ja ;
+    geo1:lat 35.718895 ;
+    geo1:long 139.766921 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都台東区谷中1-2-14"@ja .
+
+ex:242 a schema:Place ;
+    rdfs:label "Jogon Risshi Haka (Grave of Jogon Risshi)"@en,
+        "浄厳律師墓"@ja ;
+    geo1:lat 35.716972 ;
+    geo1:long 139.765079 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都台東区池之端2-5-30"@ja .
+
+ex:243 a schema:Place ;
+    rdfs:label "Shiki-an (Hermitage of MASAOKA Shiki)"@en,
+        "子規庵"@ja ;
+    geo1:lat 35.724461 ;
+    geo1:long 139.776392 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都台東区根岸2-5-11"@ja .
+
+ex:244 a schema:Place ;
+    rdfs:label "NAKAMURA Fusetsu Kyutaku; Shodo Hakubutsukan (Former Residence of NAKAMURA Fusetsu; Calligraphy Museum)"@en,
+        "中村不折旧宅（書道博物館）"@ja ;
+    geo1:lat 35.724711 ;
+    geo1:long 139.776467 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都台東区根岸2-10-4"@ja .
+
+ex:245 a schema:Place ;
+    rdfs:label "ShibaToshogu no Icho (Ginkgo Tree at Shiba Tosho-gu Shrine)"@en,
+        "芝東照宮のイチョウ"@ja ;
+    geo1:lat 35.655104 ;
+    geo1:long 139.748602 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/天然記念物> ;
+    schema:address "東京都港区芝公園4-8-10"@ja .
+
+ex:246 a schema:Place ;
+    rdfs:label "Shimoyakebe Iseki (Shimoyakebe Remains)"@en,
+        "下宅部遺跡"@ja ;
+    geo1:lat 35.76625 ;
+    geo1:long 139.451301 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/史跡> ;
+    schema:address "東京都東村山市多摩湖町４丁目３ 番地"@ja .
+
+ex:25 a schema:Place ;
+    rdfs:label "Kyu OGINO-ke Jutaku (Former House of OGINO Family)"@en,
+        "旧荻野家住宅"@ja ;
+    geo1:lat 35.581958 ;
+    geo1:long 139.447453 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都町田市野津田町1270"@ja .
+
+ex:26 a schema:Place ;
+    rdfs:label "Kongo-ji Kyu Gobugongen Shaden (Former Five-Gongen Hall of Kongo-ji Temple)"@en,
+        "金剛寺旧五部権現社殿"@ja ;
+    geo1:lat 35.662269 ;
+    geo1:long 139.409736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都日野市高幡733"@ja .
+
+ex:27 a schema:Place ;
+    rdfs:label "Kumagawa-jinja Honden (Main Hall of Kumagawa-jinja Shrine)"@en,
+        "熊川神社本殿"@ja ;
+    geo1:lat 35.723658 ;
+    geo1:long 139.333882 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都福生市熊川660"@ja .
+
+ex:28 a schema:Place ;
+    rdfs:label "Aso-jinja Honden (Main Hall of Aso-jinja Shrine)"@en,
+        "阿蘇神社本殿"@ja ;
+    geo1:lat 35.762913 ;
+    geo1:long 139.297931 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都羽村市羽加美4-6-7"@ja .
+
+ex:29 a schema:Place ;
+    rdfs:label "Shinsho-ji yakushi-do (Yakushi-do Hall in Shinsho-ji Temple)"@en,
+        "真照寺薬師堂"@ja ;
+    geo1:lat 35.721895 ;
+    geo1:long 139.268324 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都あきる野市引田863"@ja .
+
+ex:3 a schema:Place ;
+    rdfs:label "Senso-ji Rokkakudo (Rokkakudo Hall of  Senso-ji Temple)"@en,
+        "浅草寺六角堂"@ja ;
+    geo1:lat 35.713968 ;
+    geo1:long 139.796449 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都台東区浅草2-3-1"@ja .
+
+ex:30 a schema:Place ;
+    rdfs:label "Takakura; Rokkyakugura (Raised Floor Storagehouse; Storagehouse with Six legs)"@en,
+        "高倉（六脚倉）"@ja ;
+    geo1:lat 33.102196 ;
+    geo1:long 139.785785 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都八丈町大賀郷1186"@ja .
+
+ex:31 a schema:Place ;
+    rdfs:label "Itae Chakushoku OMORI Hikoshichi Zu (Image of OMORI Hikoshichi; Color on wooden board) "@en,
+        "板絵着色大森彦七図"@ja ;
+    geo1:lat 35.721962 ;
+    geo1:long 139.713772 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都豊島区雑司が谷3-15-20"@ja .
+
+ex:32 a schema:Place ;
+    rdfs:label "Itae Chakushoku San'nin Shizuka Shirabyoshi Zu (Image of San'nin Shizuka Shirabyoshi; color on wooden board)"@en,
+        "板絵着色三人静白拍子図"@ja ;
+    geo1:lat 35.721962 ;
+    geo1:long 139.713772 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都豊島区雑司が谷3-15-20"@ja .
+
+ex:33 a schema:Place ;
+    rdfs:label "Kenpon Chakushoku Benzaiten Jugo Doji Zo ( Goddess Benzaiten with 15 servants; color on silk)"@en,
+        "絹本着色弁才天十五童子像"@ja ;
+    geo1:lat 35.662269 ;
+    geo1:long 139.409736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都日野市高幡733"@ja .
+
+ex:34 a schema:Place ;
+    rdfs:label "Dozo Jizo Bosatsu Zazo; Edo 6 Jizo no Hitotsu (Copper Statue of Seated Jizo Bosatsu ; One of Edo Six Jizo)"@en,
+        "銅造地蔵菩薩坐像（江戸六地蔵の一）"@ja ;
+    geo1:lat 35.689938 ;
+    geo1:long 139.70951 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都新宿区新宿2-9-2"@ja .
+
+ex:35 a schema:Place ;
+    rdfs:label "Dozo Jizo Bosatsu Zazo; Edo 6 Jizo no Hitotsu (Copper Statue of Seated Jizo Bosatsu ; One of Edo Six Jizo)"@en,
+        "銅造地蔵菩薩坐像（江戸六地蔵の一）"@ja ;
+    geo1:lat 35.724242 ;
+    geo1:long 139.800162 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都台東区東浅草2-12-13"@ja .
+
+ex:36 a schema:Place ;
+    rdfs:label "Mokuzo Jikokuten Ryuzo (Wooden Statue of Standing Jikokuten (a guardian deity))"@en,
+        "木造持国天立像　木造増長天立像　（二天門安置）"@ja ;
+    geo1:lat 35.713968 ;
+    geo1:long 139.796449 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都台東区浅草2-3-1"@ja .
+
+ex:37 a schema:Place ;
+    rdfs:label "Dozo Amida Nyorai Zazo (Copper Statue of Seated Amida Nyorai)"@en,
+        "銅造阿弥陀如来坐像"@ja ;
+    geo1:lat 35.693309 ;
+    geo1:long 139.792007 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都墨田区両国2-8-10"@ja .
+
+ex:38 a schema:Place ;
+    rdfs:label "Dozo Jizo Bosatsu Zazo; Edo 6 Jizo no Hitotsu (Copper Statue of Seated Jizo Bosatsu ; One of Edo Six Jizo)"@en,
+        "銅造地蔵菩薩坐像（江戸六地蔵の一）"@ja ;
+    geo1:lat 35.681494 ;
+    geo1:long 139.800204 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都江東区白河1-3-32"@ja .
+
+ex:39 a schema:Place ;
+    rdfs:label "Dozo Jizo Bosatsu Zazo; Edo 6 Jizo no Hitotsu (Copper Statue of Seated Jizo Bosatsu ; One of Edo Six Jizo)"@en,
+        "銅造地蔵菩薩坐像（江戸六地蔵の一）"@ja ;
+    geo1:lat 35.609676 ;
+    geo1:long 139.743532 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都品川区南品川3-5-17"@ja .
+
+ex:4 a schema:Place ;
+    rdfs:label "Kyu SHIMAZU Koshaku-ke Sodegasaki Hontei; Seisen Joshi Daigaku Honkan (Western Style Main Building of Former Residence of Duke SHIMAZU in Sodegasaki)"@en,
+        "旧島津公爵家袖ヶ崎本邸洋館（清泉女子大学本館）"@ja ;
+    geo1:lat 35.627681 ;
+    geo1:long 139.728688 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都品川区東五反田3-16-21"@ja .
+
+ex:40 a schema:Place ;
+    rdfs:label "Mokuzo Shaka Sanzon oyobi Gohyaku Rakan to zo (Wooden statues of Shakamuni Buddha Triad and Five Hundreds Arhats)"@en,
+        "木造釈迦三尊及び五百羅漢等像"@ja ;
+    geo1:lat 35.628895 ;
+    geo1:long 139.709315 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都目黒区下目黒3-20-11"@ja .
+
+ex:41 a schema:Place ;
+    rdfs:label "Mokuzo Amida Nyorai; Kuhon, Zazo, Sanbutsu-do Anchi (Wooden statue of seated Amida Nyorai (in nine levels of the Pure Land); Enshrined in Sanbutsu-do Hall)"@en,
+        "木造阿弥陀如来（九品）坐像（三仏堂安置）"@ja ;
+    geo1:lat 35.608276 ;
+    geo1:long 139.661386 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都世田谷区奥沢7-41-3"@ja .
+
+ex:42 a schema:Place ;
+    rdfs:label "Mokuzo Juichi-men Kanzeon Bosatsu Ryuzo (Wooden Statue of Standing Eleven-faces Kanzeon)"@en,
+        "木造十一面観世音菩薩立像"@ja ;
+    geo1:lat 35.641172 ;
+    geo1:long 139.420081 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八王子市大塚378"@ja .
+
+ex:43 a schema:Place ;
+    rdfs:label "Mokuzo Dainichi Nyorai; Kongokai Zazo, Dainichi-do Anchi (Wooden statue of seated Dainichi Nyorai; The Diamond Realm, Enshrined in Dainichi-do Hall)"@en,
+        "木造大日如来（金剛界）坐像（大日堂安置）"@ja ;
+    geo1:lat 35.63289 ;
+    geo1:long 139.298475 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八王子市館町1630"@ja .
+
+ex:44 a schema:Place ;
+    rdfs:label "Mokuzo Kongo Rikishi Ryuzo (Wooden Statues of Standing Kongo Rikishi)"@en,
+        "木造金剛力士立像"@ja ;
+    geo1:lat 35.804241 ;
+    geo1:long 139.281239 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市塩船194"@ja .
+
+ex:45 a schema:Place ;
+    rdfs:label "Mokuzo Gundari Myoo Ryuzo, Myoo-do Anchi (Wooden statue of standing Gundari Myoo, Enshrined in Myoo-do Hall)"@en,
+        "木造軍荼利明王立像（明王堂安置）"@ja ;
+    geo1:lat 35.838484 ;
+    geo1:long 139.275364 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市成木1-583"@ja .
+
+ex:46 a schema:Place ;
+    rdfs:label "Mokuzo Kongo Rikishi Ryuzo Ungyo, Nio-mon Migikata Anchi (Wooden statue of standing Kongo Rikishi Ungyo, close-mouthed, Enshrined in the right side of Nio-mon gate) "@en,
+        "木造金剛力士立像　吽形（仁王門右方安置）"@ja ;
+    geo1:lat 35.838484 ;
+    geo1:long 139.275364 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市成木1-583"@ja .
+
+ex:47 a schema:Place ;
+    rdfs:label "Mokuzo Nijuhachibushu Ryuzo (Wooden Statues of 28 Attendants)"@en,
+        "木造二十八部衆立像"@ja ;
+    geo1:lat 35.804241 ;
+    geo1:long 139.281239 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市塩船194"@ja .
+
+ex:48 a schema:Place ;
+    rdfs:label "Mokuzo Kongo Rikishi Ryuzo (Wooden Statues of Standing Kongo Rikishi)"@en,
+        "木造金剛力士立像"@ja ;
+    geo1:lat 35.706113 ;
+    geo1:long 139.346224 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都昭島市拝島町1-10-14"@ja .
+
+ex:49 a schema:Place ;
+    rdfs:label "Mokuzo Shaka Nyorai Zazo (Wooden Statue of Seated Shaka Nyorai)"@en,
+        "木造釈迦如来坐像"@ja ;
+    geo1:lat 35.725616 ;
+    geo1:long 139.20214 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都あきる野市戸倉328"@ja .
+
+ex:5 a schema:Place ;
+    rdfs:label "Ryusen-ji Maefudo-do (Maefudo-do Hall of Ryusen-ji Temple)"@en,
+        "滝泉寺前不動堂"@ja ;
+    geo1:lat 35.62772 ;
+    geo1:long 139.708607 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都目黒区下目黒3-20-26"@ja .
+
+ex:50 a schema:Place ;
+    rdfs:label "Mokuzo Enmao Zazo Ryokai Saku  (Wooden statue of Enma-o made by Ryokai)"@en,
+        "木造閻魔王坐像　了戒作"@ja ;
+    geo1:lat 35.741107 ;
+    geo1:long 139.276961 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都西多摩郡日の出町大字平井860"@ja .
+
+ex:51 a schema:Place ;
+    rdfs:label "Mokuzo Kanzeon Bosatsu Ryuzo (Wooden Statue of Standing Kanzeon Bosatsu) 　"@en,
+        "木造観世音菩薩立像　1?"@ja ;
+    geo1:lat 34.773122 ;
+    geo1:long 139.362808 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都大島町元町地の岡"@ja .
+
+ex:52 a schema:Place ;
+    rdfs:label "Mokuzo Shaka Nyorai Zazo Minbu Saku (Wooden Statue of Seated Shaka Nyorai, Made by Minbu)"@en,
+        "木造釈迦如来坐像　民部作"@ja ;
+    geo1:lat 33.111979 ;
+    geo1:long 139.792853 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八丈町大賀郷2497"@ja .
+
+ex:53 a schema:Place ;
+    rdfs:label "Mokuzo Tanjo Shakabutsu Ryuzo Minbu Saku (Wooden Statue of Standing Buddha at Birth, Made by Minbu) "@en,
+        "木造誕生釈迦仏立像　民部作"@ja ;
+    geo1:lat 33.111979 ;
+    geo1:long 139.792853 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八丈町大賀郷2497"@ja .
+
+ex:54 a schema:Place ;
+    rdfs:label "Mokuzo Oyo Reikan Zazo Minbu Saku (Wooden Statue of Seated Monk Oyo Reikan, Made by Minbu)"@en,
+        """木造応誉霊感坐像　民部作
+"""@ja ;
+    geo1:lat 33.111979 ;
+    geo1:long 139.792853 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八丈町大賀郷2497"@ja .
+
+ex:55 a schema:Place ;
+    rdfs:label "Mokuzo Dainichi Nyorai; taizokai Zazo (Wooden statue of Dainichi Nyorai of Womb Realm)"@en,
+        "木造大日如来（胎蔵界）坐像"@ja ;
+    geo1:lat 33.111979 ;
+    geo1:long 139.792853 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八丈町大賀郷2497"@ja .
+
+ex:56 a schema:Place ;
+    rdfs:label "Bonsho (Temple Bell)"@en,
+        "梵鐘"@ja ;
+    geo1:lat 35.629089 ;
+    geo1:long 139.709581 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都目黒区下目黒3-20-9"@ja .
+
+ex:57 a schema:Place ;
+    rdfs:label "Bonsho (Temple Bell)"@en,
+        "梵鐘"@ja ;
+    geo1:lat 35.608276 ;
+    geo1:long 139.661386 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都世田谷区奥沢7-41-3"@ja .
+
+ex:58 a schema:Place ;
+    rdfs:label "Mokusei Gunsen Hinagata (Wooden Warship Model) "@en,
+        "木製軍船ひな形"@ja ;
+    geo1:lat 35.655957 ;
+    geo1:long 139.322352 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八王子市台町3-18-28"@ja .
+
+ex:59 a schema:Place ;
+    rdfs:label "Dosei Waniguchi (Copper Temple Gong)"@en,
+        "銅製鰐口"@ja ;
+    geo1:lat 35.782772 ;
+    geo1:long 139.150253 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市御岳山176"@ja .
+
+ex:6 a schema:Place ;
+    rdfs:label "Bukeyashiki-mon (Gate of the Samurai Residence)"@en,
+        "武家屋敷門"@ja ;
+    geo1:lat 35.639612 ;
+    geo1:long 139.677764 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都世田谷区下馬2-11-6"@ja .
+
+ex:60 a schema:Place ;
+    rdfs:label "Mokuzo Hengaku Gakubun \"Aizen-in\" (Wooden Plaque of \"Aizen-in\")"@en,
+        "木造扁額　額文「愛染院」"@ja ;
+    geo1:lat 35.838484 ;
+    geo1:long 139.275364 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市成木1-583"@ja .
+
+ex:61 a schema:Place ;
+    rdfs:label "Tetsusei Tawaragata Saisenbako (Straw Bag-shaped Offertory Box, Made of Iron)"@en,
+        "鉄製俵形賽銭箱"@ja ;
+    geo1:lat 35.782772 ;
+    geo1:long 139.150253 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都青梅市御岳山176"@ja .
+
+ex:62 a schema:Place ;
+    rdfs:label "Rengegata Kei (Lotus-shaped Kei)"@en,
+        "蓮華形磬"@ja ;
+    geo1:lat 35.656833 ;
+    geo1:long 139.47104 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都府中市南町6-33"@ja .
+
+ex:63 a schema:Place ;
+    rdfs:label "Kihachijo Amida Myogo Jiku (Kihachijo woven name of Amida on hanging scroll)"@en,
+        "黄八丈阿弥陀名号軸"@ja ;
+    geo1:lat 33.111979 ;
+    geo1:long 139.792853 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品> ;
+    schema:address "東京都八丈町大賀郷2497"@ja .
+
+ex:64 a schema:Place ;
+    rdfs:label "Nakazato Iseki Shutsudo Marukibune (Dugout Canoe from Nakazato Remains)"@en,
+        "中里遺跡出土丸木舟"@ja ;
+    geo1:lat 35.74974 ;
+    geo1:long 139.738985 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都北区王子1-1-3"@ja .
+
+ex:65 a schema:Place ;
+    rdfs:label "Tabata Fudozaka Iseki dai 17 chiten dai 8go Doko Shutsudo Ibutsu (Relics from Tabata Fudozaka Remains No17)"@en,
+        "田端不動坂遺跡第17地点第8号土坑出土遺物"@ja ;
+    geo1:lat 35.74974 ;
+    geo1:long 139.738985 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都北区王子1-1-3"@ja .
+
+ex:66 a schema:Place ;
+    rdfs:label "Inaridai Iseki Shutsudohin (Excavated Articles of Inaridai Remains)"@en,
+        "稲荷台遺跡出土品"@ja ;
+    geo1:lat 35.785461 ;
+    geo1:long 139.643109 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都板橋区赤塚5-35-25"@ja .
+
+ex:67 a schema:Place ;
+    rdfs:label "Maruyama-higashi Iseki Hokei Shuko Bo Shutsudohin (Funerary Equipment from Maruyama-higashi Remains Square-shaped Moated Burial Precint)"@en,
+        "丸山東遺跡方形周溝墓出土品"@ja ;
+    geo1:lat 35.737538 ;
+    geo1:long 139.599503 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都練馬区石神井町5-12-16"@ja .
+
+ex:68 a schema:Place ;
+    rdfs:label "Shibamata Hachiman-jinja Kofun Shutsudo Haniwa (Haniwa Unearthed from Tomb Mound of Shibamata Hachiman-jinja Shrine)"@en,
+        "柴又八幡神社古墳出土埴輪"@ja ;
+    geo1:lat 35.752887 ;
+    geo1:long 139.843351 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都葛飾区白鳥3-25-1"@ja .
+
+ex:69 a schema:Place ;
+    rdfs:label "Deyama Iseki Shutsudo Chuko Doki (Deyama Remains Spouted Vessel)"@en,
+        "出山遺跡出土注口土器"@ja ;
+    geo1:lat 35.676911 ;
+    geo1:long 139.572769 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都三鷹市新川3-7-9"@ja .
+
+ex:7 a schema:Place ;
+    rdfs:label "Myoho-ji Soshi-do (Soshi-do Hall of Myoho-ji Temple)"@en,
+        "妙法寺祖師堂"@ja ;
+    geo1:lat 35.692555 ;
+    geo1:long 139.651784 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都杉並区堀ノ内3-48-8"@ja .
+
+ex:70 a schema:Place ;
+    rdfs:label "Chofu-shi Kamiishiwara Iseki dai 15 Chiten Shutsudo Nisai Tako Bin (Two-colored multi-spout Bottles Excavated from Kami-Ishiwara Remains No15, at Chofu City)"@en,
+        "調布市上石原遺跡第15地点出土二彩多口瓶"@ja ;
+    geo1:lat 35.646898 ;
+    geo1:long 139.536191 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都調布市小島町3-26-2"@ja .
+
+ex:71 a schema:Place ;
+    rdfs:label "Shimoyakebe Iseki Shikko kanren Shutsudohin (Excavated Artifacts of Lacquer Works Excavated from Shimoyakebe Remains)"@en,
+        "下宅部遺跡漆工関連出土品"@ja ;
+    geo1:lat 35.766759 ;
+    geo1:long 139.465525 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都東村山市諏訪町1-6-3"@ja .
+
+ex:72 a schema:Place ;
+    rdfs:label "Musashi Kokubunji Ato Shutsudo no Ryokusai Kamon Sara (Green Glazeed Earthenware Plate with Incised Flower Design from Musashi Kokubun-ji Temple Site)"@en,
+        "武蔵国分寺跡出土の緑釉花文皿"@ja ;
+    geo1:lat 35.693795 ;
+    geo1:long 139.472799 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都国分寺市西元町1-13-10"@ja .
+
+ex:73 a schema:Place ;
+    rdfs:label "Karakusa Shijumon Dobuta (Copper Lid with Animal-shaped Design and Arabesque Design)"@en,
+        "唐草四獣文銅蓋"@ja ;
+    geo1:lat 35.693795 ;
+    geo1:long 139.472799 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都国分寺市西元町1-13-10"@ja .
+
+ex:74 a schema:Place ;
+    rdfs:label "Tama Newtown No.513 Iseki Shutsudohin Nara jidai, Chusei Shutsudohin (Excavated artifacts of Nara period and Middle age from Tama New Town Remains No.513)"@en,
+        "多摩ニュータウンNo.513遺跡出土品　奈良時代・中世時代出土品"@ja ;
+    geo1:lat 35.62603 ;
+    geo1:long 139.42765 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都多摩市落合1-14-2"@ja .
+
+ex:75 a schema:Place ;
+    rdfs:label "Kawarayato Kamaato gun Shutsudo Ibutsu (Excavated Artifacts from Kawarayato Oven Site)"@en,
+        "瓦谷戸窯跡群出土遺物"@ja ;
+    geo1:lat 35.613836 ;
+    geo1:long 139.49238 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都稲城市平尾1-9-1"@ja .
+
+ex:76 a schema:Place ;
+    rdfs:label "Hachijojima nai Shutsudo Masei Sekifu (Stone Axe excavated from Hachijojima Island)"@en,
+        "八丈島内出土磨製石斧"@ja ;
+    geo1:lat 33.102196 ;
+    geo1:long 139.785785 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都八丈町大賀郷1186"@ja .
+
+ex:77 a schema:Place ;
+    rdfs:label "Hachijojima Yubama Iseki Shutsudohin (Excavated Artifacts from Yubama Remains at Hachijojima Island)"@en,
+        "八丈島湯浜遺跡出土品"@ja ;
+    geo1:lat 33.102196 ;
+    geo1:long 139.785785 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/考古資料> ;
+    schema:address "東京都八丈町大賀郷1186"@ja .
+
+ex:78 a schema:Place ;
+    rdfs:label "Dozo Kanzeon Bosatsu Ryuzo (Bronze Statue of Standing Kanzeon Bosatsu (Sk.Avalokitesvara))"@en,
+        "銅造観世音菩薩立像"@ja ;
+    geo1:lat 35.693795 ;
+    geo1:long 139.472799 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品・考古資料> ;
+    schema:address "東京都国分寺市西元町1-13-10"@ja .
+
+ex:79 a schema:Place ;
+    rdfs:label "Dokyo (Bronze Mirrors)"@en,
+        "銅鏡"@ja ;
+    geo1:lat 34.773758 ;
+    geo1:long 139.358314 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品・考古資料> ;
+    schema:address "東京都大島町元町字地の岡30-2"@ja .
+
+ex:8 a schema:Place ;
+    rdfs:label "Myoho-ji Shoin; Onari-no-ma (Reception Rooms of Myoho-ji Temple; Rooms for Accommodation of Shogun)"@en,
+        "妙法寺書院（御成間）"@ja ;
+    geo1:lat 35.692555 ;
+    geo1:long 139.651784 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都杉並区堀ノ内3-48-8"@ja .
+
+ex:80 a schema:Place ;
+    rdfs:label "Dokyo (Bronze Mirrors)"@en,
+        "銅鏡　"@ja ;
+    geo1:lat 34.733749 ;
+    geo1:long 139.356854 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品・考古資料> ;
+    schema:address "東京都大島町野増字大宮"@ja .
+
+ex:81 a schema:Place ;
+    rdfs:label "Dokyo (Bronze Mirrors)"@en,
+        "銅鏡　"@ja ;
+    geo1:lat 34.773758 ;
+    geo1:long 139.358314 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品・考古資料> ;
+    schema:address "東京都大島町元町字地の岡30-2"@ja .
+
+ex:82 a schema:Place ;
+    rdfs:label "Dokyo (Bronze Mirrors)"@en,
+        "銅鏡　"@ja ;
+    geo1:lat 34.531296 ;
+    geo1:long 139.276182 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/美術工芸品・考古資料> ;
+    schema:address "東京都利島村3"@ja .
+
+ex:83 a schema:Place ;
+    rdfs:label "Tsurezuregusa Hangi (Printing wood blocks of Tsurezuregusa Essays in Idleness)"@en,
+        "徒然草板木"@ja ;
+    geo1:lat 35.654375 ;
+    geo1:long 139.71138 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/典籍> ;
+    schema:address "東京都渋谷区東2-9-1"@ja .
+
+ex:84 a schema:Place ;
+    rdfs:label "Genryaku Kohon Man-yoshu Maki 1, Maki 2, Maki 7 Hangi (Printing wood blocks of Man'yoshu Anthology of Ten Thousand Leaves, Genryaku Variorum vol. 1, 2, 7)"@en,
+        "元暦校本万葉集巻一、巻二、巻七板木"@ja ;
+    geo1:lat 35.654375 ;
+    geo1:long 139.71138 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/典籍> ;
+    schema:address "東京都渋谷区東2-9-1"@ja .
+
+ex:85 a schema:Place ;
+    rdfs:label "Suido-no-Ishibumi-no-ki (Description of Monument in Commemoration of Kanda-josui Waterworks and Tamagawa-josui Waterworks)"@en,
+        "水道碑記"@ja ;
+    geo1:lat 35.687619 ;
+    geo1:long 139.714396 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都新宿区内藤町87"@ja .
+
+ex:86 a schema:Place ;
+    rdfs:label "Mashiyama Sessai Hakubutsu zufu Kankei Shiryo Mushizuka-hi (Materials for the MASHIYAMA Sessai Illustrated Book of Natural History, Monument for Insects)"@en,
+        "増山雪斎博物図譜関係資料　虫塚碑"@ja ;
+    geo1:lat 35.721453 ;
+    geo1:long 139.774204 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都台東区上野桜木1-14-11"@ja .
+
+ex:87 a schema:Place ;
+    rdfs:label "Asakusa Kannon Kaisatsu no Hi (Monument for Prohibition of killing at the vicinity of Senso-ji Temple)"@en,
+        "浅草観音戒殺碑"@ja ;
+    geo1:lat 35.708966 ;
+    geo1:long 139.796628 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都台東区雷門2-2"@ja .
+
+ex:88 a schema:Place ;
+    rdfs:label "Asukayama-no-Hi (Monument of Mt. Asukayama)"@en,
+        "飛鳥山碑"@ja ;
+    geo1:lat 35.751165 ;
+    geo1:long 139.738124 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都北区王子1-1"@ja .
+
+ex:89 a schema:Place ;
+    rdfs:label "Kyu Toshima-gun Tokumaru-mura Nanushi YASUI-ke Monjo (Local Official Documents of  Former Toshima county Tokumaru Village by headman YASUI Family)"@en,
+        "旧豊島郡徳丸村名主安井家文書"@ja ;
+    geo1:lat 35.751164 ;
+    geo1:long 139.709246 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都板橋区"@ja .
+
+ex:9 a schema:Place ;
+    rdfs:label "Myoho-ji Nio-mon (Nio-mon Gate of Myoho-ji Temple)"@en,
+        "妙法寺仁王門"@ja ;
+    geo1:lat 35.692555 ;
+    geo1:long 139.651784 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/建造物> ;
+    schema:address "東京都杉並区堀ノ内3-48-8"@ja .
+
+ex:90 a schema:Place ;
+    rdfs:label "Takahatazan Kongo-ji Monjo (Documents of Takahatazan Kongo-ji Temple)"@en,
+        "高幡山金剛寺文書"@ja ;
+    geo1:lat 35.662269 ;
+    geo1:long 139.409736 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都日野市高幡733"@ja .
+
+ex:91 a schema:Place ;
+    rdfs:label "Tenmon 21 nen Shu Yakushikuyoho Kifuda (Wooden Tablet offered to the Yakushi-do hall of Yoshiya-jinja shrine in 1552)"@en,
+        "天文二十一年修薬師供養法木札"@ja ;
+    geo1:lat 34.773758 ;
+    geo1:long 139.358314 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都大島町元町地の岡30-2"@ja .
+
+ex:92 a schema:Place ;
+    rdfs:label "Hachijojima Nishiyama Bokushinkyo-Ki-no-Hi (Monument in Commemoration of the Transfer of the Local God)"@en,
+        "八丈島西山卜神居記碑"@ja ;
+    geo1:lat 33.120434 ;
+    geo1:long 139.80201 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/古文書> ;
+    schema:address "東京都八丈町三根１005"@ja .
+
+ex:93 a schema:Place ;
+    rdfs:label "Ikkokubashi Maigoshirase Sekihyo (Ikkokubashi Bridge Mark Stone for Lost Children)"@en,
+        "一石橋迷子しらせ石標"@ja ;
+    geo1:lat 35.683948 ;
+    geo1:long 139.77088 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都中央区八重洲1-11先"@ja .
+
+ex:94 a schema:Place ;
+    rdfs:label "Saibutsu Itabi (Stone Monument made by Saibutsu)"@en,
+        "西仏板碑"@ja ;
+    geo1:lat 35.713968 ;
+    geo1:long 139.796449 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都台東区浅草2-3-1"@ja .
+
+ex:95 a schema:Place ;
+    rdfs:label "Sekizo Meireki Taika Oshisha-to Kuyoto (Commemoration Stone Pagoda for the dead of the Great Fire of Meireki era)"@en,
+        "石造明暦大火横死者等供養塔"@ja ;
+    geo1:lat 35.693309 ;
+    geo1:long 139.792007 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都墨田区両国2-8-10"@ja .
+
+ex:96 a schema:Place ;
+    rdfs:label "Daien-ji Sekibutsu-gun (Statues of Buddha at Daien-ji Temple)"@en,
+        "大円寺石仏群"@ja ;
+    geo1:lat 35.632725 ;
+    geo1:long 139.713753 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都目黒区下目黒1-8-5"@ja .
+
+ex:97 a schema:Place ;
+    rdfs:label "Bunka 4 nen Eitaibashi Horaku Oshisha Kuyo-to oyobi Sekihi (Monumental Stupa and Stone Monument for the Dead in the Falling of the Eitai Bridge in 1807)"@en,
+        "文化4年永代橋崩落横死者供養塔及び石碑"@ja ;
+    geo1:lat 35.629089 ;
+    geo1:long 139.709581 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都目黒区下目黒3-20-9"@ja .
+
+ex:98 a schema:Place ;
+    rdfs:label "Tenmei 3 nen Asama-yama Funka Oshisha Kuyohi (Monument for the Dead in the Eruption of Mt. Asama in 1783)"@en,
+        "天明三年浅間山噴火横死者供養碑"@ja ;
+    geo1:lat 35.727668 ;
+    geo1:long 139.893773 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都江戸川区東小岩2-24-2"@ja .
+
+ex:99 a schema:Place ;
+    rdfs:label "Hachijojima Kansho Yuraihi (Monument for the Origin of Sweet Potato in Hachijo Island)"@en,
+        "八丈島甘藷由来碑"@ja ;
+    geo1:lat 33.112742 ;
+    geo1:long 139.789067 ;
+    ex:culturalPropertyCategory <https://example.org/tokyo-cultural-property/category/都指定文化財> ;
+    ex:culturalPropertyType <https://example.org/tokyo-cultural-property/type/歴史資料> ;
+    schema:address "東京都八丈町"@ja .
+
+<https://example.org/tokyo-cultural-property/type/無形民俗文化財（民俗芸能）> a skos:Concept ;
+    skos:prefLabel "無形民俗文化財（民俗芸能）"@ja .
+
+<https://example.org/tokyo-cultural-property/type/無形民俗文化財（風俗慣習）> a skos:Concept ;
+    skos:prefLabel "無形民俗文化財（風俗慣習）"@ja .
+
+<https://example.org/tokyo-cultural-property/type/典籍> a skos:Concept ;
+    skos:prefLabel "典籍"@ja .
+
+<https://example.org/tokyo-cultural-property/type/工芸技術> a skos:Concept ;
+    skos:prefLabel "工芸技術"@ja .
+
+<https://example.org/tokyo-cultural-property/type/有形民俗文化財> a skos:Concept ;
+    skos:prefLabel "有形民俗文化財"@ja .
+
+<https://example.org/tokyo-cultural-property/type/美術工芸品・考古資料> a skos:Concept ;
+    skos:prefLabel "美術工芸品・考古資料"@ja .
+
+<https://example.org/tokyo-cultural-property/type/古文書> a skos:Concept ;
+    skos:prefLabel "古文書"@ja .
+
+<https://example.org/tokyo-cultural-property/type/名勝> a skos:Concept ;
+    skos:prefLabel "名勝"@ja .
+
+<https://example.org/tokyo-cultural-property/type/歴史資料> a skos:Concept ;
+    skos:prefLabel "歴史資料"@ja .
+
+<https://example.org/tokyo-cultural-property/type/考古資料> a skos:Concept ;
+    skos:prefLabel "考古資料"@ja .
+
+<https://example.org/tokyo-cultural-property/type/建造物> a skos:Concept ;
+    skos:prefLabel "建造物"@ja .
+
+<https://example.org/tokyo-cultural-property/type/美術工芸品> a skos:Concept ;
+    skos:prefLabel "美術工芸品"@ja .
+
+<https://example.org/tokyo-cultural-property/type/天然記念物> a skos:Concept ;
+    skos:prefLabel "天然記念物"@ja .
+
+<https://example.org/tokyo-cultural-property/type/旧跡> a skos:Concept ;
+    skos:prefLabel "旧跡"@ja .
+
+<https://example.org/tokyo-cultural-property/type/史跡> a skos:Concept ;
+    skos:prefLabel "史跡"@ja .
+
+<https://example.org/tokyo-cultural-property/category/都指定文化財> a skos:Concept ;
+    skos:prefLabel "都指定文化財"@ja .
+
