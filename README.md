@@ -112,7 +112,7 @@ RDF化した文化財データをSPARQLで検索します。
 
 
 
-https://www.opendata.metro.tokyo.lg.jp/suisyoudataset/130001\_cultural\_property.csv
+[東京都の公開CSV](https://www.opendata.metro.tokyo.lg.jp/suisyoudataset/130001_cultural_property.csv)
 
 
 
