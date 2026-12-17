@@ -1,5 +1,5 @@
-
 streamlit
 pandas
 folium
 rdflib
+pyparsing<3.3
